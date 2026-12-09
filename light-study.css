@@ -1,0 +1,115 @@
+.light-study {
+  --light-study-accent: #edc688;
+  --light-study-muted: #bcb0ba;
+  border: 1px solid #ead1ad29;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #eee7e8;
+  background: radial-gradient(ellipse at 70% 0%, #251d24, #141017 70%);
+}
+
+.light-study-visuals {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.light-study-panel {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(10px, 2.6vw, 22px) clamp(8px, 2vw, 18px) 0;
+}
+
+.light-study-panel + .light-study-panel {
+  border-inline-start: 1px solid #ead1ad1c;
+}
+
+.light-study-panel figcaption {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  color: #e7dadd;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.light-study-panel figcaption span {
+  color: var(--light-study-accent);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .04em;
+}
+
+.light-study-panel svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.light-study-dial-frame {
+  position: relative;
+}
+
+.light-study-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 55%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.light-study-knob:hover {
+  outline: 1px solid #edc68872;
+  outline-offset: 2px;
+}
+
+.light-study-knob.is-dragging {
+  cursor: grabbing;
+}
+
+.light-study-controls {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 3em;
+  align-items: center;
+  gap: 0 clamp(10px, 2.4vw, 20px);
+  padding: 6px clamp(12px, 3vw, 24px) 14px;
+  border-top: 1px solid #ead1ad21;
+}
+
+.light-study-controls label,
+.light-study-controls output {
+  font-size: 12px;
+}
+
+.light-study-controls output {
+  color: var(--light-study-accent);
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.light-study-controls input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  accent-color: var(--light-study-accent);
+  cursor: ew-resize;
+}
+
+.light-study-controls input:focus-visible {
+  outline: 2px solid var(--light-study-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.light-study-controls p {
+  grid-column: 1 / -1;
+  margin: 2px 0 0;
+  color: var(--light-study-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <path id="thread" d="M7.5 32.5V20.5C7.5 14.9 10.6 11 15.3 11c4.9 0 7.8 3.9 7.8 9.5v9.1m0-9.1c0-7.2 3.3-12 8.9-12 5.1 0 8.3 4.3 8.3 10.6v4.2c0 7.2-4.3 11.7-11 12.3-5.5.5-9.3 2.2-11.5 5.9"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use href="#thread" stroke="#211b2b" stroke-width="5.6"/>
+    <use href="#thread" stroke="#efebf4" stroke-width="3.3"/>
+  </g>
+</svg>

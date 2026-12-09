@@ -1,0 +1,37 @@
+:root{--ink:#efeee9;--muted:#a7aeac;--bg:#171819;background:var(--bg)}
+body{background:var(--bg);color:var(--ink)}
+.atmosphere{background:radial-gradient(ellipse at 66% 43%,#394142 0%,#242829 30%,#191b1c 58%,#141516 100%)}
+.atmosphere:after{inset:0;filter:none;background:linear-gradient(117deg,transparent 30%,#c5d7d108 44%,transparent 58%);opacity:1;animation:none}
+.air-light,#buoyancy-thread{display:none}.air-grain{opacity:.025}
+.spatial-fog{overflow:hidden;contain:strict}#fog-far{opacity:.5}#fog-near{opacity:.26}
+.vapor{position:absolute;display:block;width:150vw;height:42vh;background:url('assets/vapor-3.png') center/100% 100% no-repeat;will-change:transform;pointer-events:none;animation:vapor-pass 66s linear infinite}
+.vapor-a{left:-90vw;top:58%;opacity:.48;animation-delay:-12s}
+.vapor-b{left:-90vw;top:12%;height:26vh;opacity:.28;animation-name:vapor-return;animation-duration:86s;animation-delay:-48s;background-image:url('assets/vapor-19.png')}
+.vapor-c{left:-110vw;top:76%;height:30vh;opacity:.6;animation-duration:49s;animation-delay:-31s;background-image:url('assets/vapor-19.png')}
+@keyframes vapor-pass{from{transform:translate3d(-10vw,0,0)}to{transform:translate3d(240vw,-5vh,0)}}
+@keyframes vapor-return{from{transform:translate3d(240vw,0,0)}to{transform:translate3d(-10vw,4vh,0)}}
+.fog-paused .vapor{animation-play-state:paused}
+.header .pill{background:#c6d9d008;border-color:#e6ede323;backdrop-filter:none}
+.header .pill:hover{background:#e6ede314}.brand small,.hero-whisper{color:#9ca8a5}
+.intro-copy{top:24%;width:31%;gap:28px}.intro-copy .shell-label{color:#aeb8b4;font-size:10px;letter-spacing:.06em}.shell-label span{color:#889693!important}
+.intro h1{font-size:clamp(30px,3.2vw,50px);line-height:1.5;text-shadow:none;color:#efeee9}
+.hero-sub{color:#b7c3be;line-height:1.65;margin-top:26px}.hero-whisper{display:block;font-size:10px}
+.intro-end{top:67%;left:28%}.intro-end h2{font-weight:300;color:#efeee9}.intro-end>p{color:#9caaa4}.intro-end .pill{background:#c5d9cf08;border-color:#d5e5dc32;backdrop-filter:none}
+.intro-note{color:#8e9b95}.intro{height:150vh}
+.chapter{height:150vh}.chapter-copy{opacity:1!important;visibility:visible!important}.chapter-copy .category{color:#94a39d;font-size:10px;letter-spacing:.035em}
+.chapter-copy h2{font-family:'DengXian','Microsoft YaHei',sans-serif;font-size:clamp(25px,2.7vw,40px);font-weight:300;color:#efeee9}
+.project-english{top:27%;font-size:10px;color:#97a8a0;border-color:#cadbd142;line-height:1.5}
+.chapter-copy .description{color:#b1bdb6;text-shadow:none;font-size:12px}
+.chapter-copy .pill{color:#e5ece5;border-color:#d9e7dd47;transition:border-color .2s,color .2s}
+.chapter-copy .pill:hover{color:#fff;border-color:#f3f7ee}
+.ice-metadata{color:#c9d5cc}.ice-metadata span,.chapter-number,.chapter-bottom{color:#80948a}
+.orb-heading p,.orb-controls p,.orb-links button{color:#9aaea2}.orb-heading h2{color:#eceee7}
+.orb-background{color:#b9c9bf;opacity:.05}.lab-view{background:#ffffff04;border-color:#d2e4d21c;backdrop-filter:none}.lab-view button{color:#94a99a}.lab-view button[aria-pressed=true]{background:#e8efe611;color:#eaf0e4}.orb-controls .pill{background:#d0dfd408;border-color:#cadaca24}
+.archive{background:transparent}.archive-head p,.card-meta p,.card-meta>span,.about-copy>p,.experience p,.experience span,.skills span{color:#9aaba0}
+.work-card figure img{filter:saturate(.86)}.work-card:hover figure img{filter:saturate(1)}
+.contact-poem,.contact-item span,.contact footer,.contact-center-note{color:#9fac9f}.contact-subtitle{color:#9bac9d}.contact-background{color:#b2c8b4;opacity:.055}
+.lab-index{background:#1c2320f5;border-color:#d9e3d723;box-shadow:0 20px 70px #0004}.lab-index-top,.lab-index>p,.lab-project small,.lab-index-contact{color:#9cad9e}
+.sound-toggle,.progress-ui,.scroll-hint{color:#a7b5a8}.progress-track{background:#f0f2e915}.progress-track span{background:#b7c8b5}
+.sound-toggle:hover,.sound-toggle:focus-visible{background:#e9f4df08;border-color:#e9f4df32}
+@media(max-width:800px){.intro-copy{top:17%;width:75%;gap:18px}.intro h1{font-size:29px}.hero-sub{margin-top:16px;font-size:10px}.intro-end{left:50%;top:69%;width:84%}.project-english{top:26%;font-size:9px}.chapter-copy h2{font-size:26px}.vapor{height:25vh}#fog-far{opacity:.35}#fog-near{opacity:.18}}
+@media(prefers-reduced-motion:reduce){.vapor{animation:none;will-change:auto;transform:translate3d(90vw,0,0)}}

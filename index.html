@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>阿蛮的一团想法 · MANMAN</title>
+  <meta name="description" content="赵苗青 / 阿蛮的设计作品集。探索视觉、品牌、IP、适老化设计与 AI 影像中的故事。">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="favicon.svg?v=thread" type="image/svg+xml"><link rel="stylesheet" href="daylight.css?v=portfolio-nov"><link rel="stylesheet" href="unwind.css?v=about-thread"><link rel="stylesheet" href="light-study.css">
+</head>
+<body>
+<div class="atmosphere" aria-hidden="true"><div class="air-light air-light-a"></div><div class="air-light air-light-b"></div><div class="air-light air-light-c"></div><div class="air-grain"></div></div>
+<div class="depth-words" aria-hidden="true"><span class="depth-word depth-word-a">A curious</span><span class="depth-word depth-word-b">thread.</span><span class="depth-word depth-word-c">A curious mind.</span></div>
+<div class="scene-thread" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M-10 78 C14 20 27 92 55 54 S78 10 110 41"/></svg></div>
+<canvas id="buoyancy-thread" aria-hidden="true"></canvas>
+<div id="fog-far" class="spatial-fog" aria-hidden="true"></div>
+<canvas id="portfolio-scene" aria-label="随滚动逐层解开的 3D 毛线团与六个作品球"></canvas>
+<div id="fog-near" class="spatial-fog" aria-hidden="true"></div>
+<a class="skip" href="#projects">浏览作品</a>
+<header class="header">
+  <a class="brand" href="#home" aria-label="MANMAN 首页">
+    <img class="brand-mark" src="favicon.svg?v=thread" width="44" height="44" alt="">
+    <span class="brand-name">MANMAN<small>阿蛮的作品集</small></span>
+  </a>
+  <nav aria-label="主导航"><button class="pill lab-index-toggle" aria-controls="lab-index" aria-expanded="false">浏览作品</button><a class="nav-work" href="#projects">作品</a><a class="pill" href="#about">关于我</a><button class="pill" id="menu-toggle" aria-expanded="false" aria-controls="menu">目录 <span class="menu-icon">☰</span></button></nav>
+</header>
+<div class="menu-panel" id="menu" hidden><div id="menu-projects"></div><a href="#contact">联系我</a></div>
+<aside class="lab-index" id="lab-index" hidden aria-labelledby="lab-index-title">
+  <div class="lab-index-top">
+    <h2 id="lab-index-title">浏览作品</h2>
+    <button type="button" class="lab-index-close" aria-label="关闭作品索引">关闭 <span aria-hidden="true">×</span></button>
+  </div>
+  <div class="lab-filters" role="group" aria-label="筛选作品">
+    <button type="button" data-filter="all" aria-pressed="true">全部</button>
+    <button type="button" data-filter="visual" aria-pressed="false">视觉 / 品牌</button>
+    <button type="button" data-filter="interaction" aria-pressed="false">交互</button>
+    <button type="button" data-filter="film" aria-pressed="false">AI 影像</button>
+  </div>
+  <div class="lab-index-content">
+    <ul id="lab-project-list"></ul>
+    <div class="lab-index-preview"><img alt="" loading="lazy" decoding="async"></div>
+  </div>
+  <a class="lab-index-contact" href="#contact">联系阿蛮 <span aria-hidden="true">↗</span></a>
+</aside>
+<main>
+<section class="intro" id="home" aria-label="滚动抽线，解开阿蛮的六个作品"><div class="intro-stage">
+  <div class="intro-copy">
+    <p class="shell-label"><strong>赵苗青 / 阿蛮</strong><span>品牌视觉、交互与 AI 影像</span></p>
+    <div class="hero-center"><h1>把想法，<br>慢慢解开。</h1><p class="hero-sub">Everything begins<br>with a loose thread.</p><span class="hero-whisper"></span></div>
+  </div>
+  <div class="phone-caption" hidden></div><div class="intro-end" hidden></div>
+  <div class="field-annotations" aria-label="毛线里藏着的六个作品"></div>
+  <section id="field-preview" class="field-preview" aria-label="项目预览" hidden></section>
+  <p class="field-caption">一团好奇心<span>Six worlds, still becoming.</span></p>
+  <div class="unwind-instruction">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-5-5 5 5 5-5"/></svg>
+    <strong><span id="unwind-instruction-text" class="cue-mouse">滚动，抽出一根线</span><span id="unwind-touch-text" class="cue-touch">向上滑，抽出一根线</span></strong>
+  </div>
+  <div class="field-hud"><div class="field-speed"><span class="field-speed-track"><i class="field-speed-fill"></i></span><span id="unwind-amount">0%</span></div><div class="field-tools"><button id="field-reset">重新缠好</button><a class="field-work-link" href="#projects">查看全部作品 <span aria-hidden="true">↗</span></a></div></div>
+</div></section>
+<section class="orb-section" id="orbs" aria-labelledby="orb-heading"><div class="orb-stage"><div class="orb-background" aria-hidden="true">A world of<br>possibilities.</div><div class="orb-heading"><p>Explore the way ideas take shape.</p><h2 id="orb-heading">想象，在此悬浮。</h2></div><div class="lab-view" role="group" aria-label="球群排列方式"><button data-layout="cluster" aria-pressed="true">聚合</button><button data-layout="orbit" aria-pressed="false">展开</button></div><div class="orb-controls"><p id="orb-hint">拖动小球，轻轻碰撞 · 点击查看作品</p><button class="pill" id="reset-orbs">重新聚合</button></div><div class="orb-links" aria-label="选择作品"></div><div class="scene-unavailable" hidden>球体预览暂不可用，可通过下方项目名称浏览作品。</div></div></section>
+<div id="chapters"></div>
+<section class="archive" id="projects"><div class="archive-head"><p>Selected works / 2023 — 2026</p><h2>每个想法，<br>都有自己的世界。</h2><p>选择一个作品，展开完整的设计过程。</p></div><div class="archive-grid" id="archive-grid"></div></section>
+<section class="about" id="about">
+  <canvas class="about-thread" aria-hidden="true"></canvas>
+  <div class="portrait"><img src="assets/portrait.jpg" alt="赵苗青个人肖像" loading="lazy"><span>阿蛮 / MANMAN</span></div>
+  <div class="about-copy">
+    <p>你好，我是赵苗青。</p>
+    <h2>保持好奇。<br>继续探索。</h2>
+    <p class="personal-belief">世界有浮力，放松就会被托举。</p>
+    <p>吉林艺术学院 · 数字媒体艺术本科<br>数字交互方向 / 交互工作室</p>
+    <p>我关注如何把产品卖点转化为创意和视觉表达。在品牌与海外营销设计中，我用 AIGC 探索概念、制作图像，也把重复任务整理成可复用的工作流。</p>
+    <div class="skills"><span>Photoshop</span><span>Illustrator</span><span>Figma</span><span>ComfyUI</span><span>ChatGPT</span><span>Codex</span></div>
+    <div class="experience">
+      <div class="experience-entry">
+        <p><span>2026.08 — 2026.11.05</span><strong>影石创新科技股份有限公司（Insta360）</strong>海外市场部 · 设计实习生（Design Intern）</p>
+        <dl class="experience-duties">
+          <div>
+            <dt>营销视觉</dt>
+            <dd>承接 EU 市场及区域 Campaign 设计，完成社媒 KV、Story、Teaser、Carousel、EDM，以及电商主图和详情页，支持多尺寸、多语言延展。</dd>
+          </div>
+          <div>
+            <dt>营销页面</dt>
+            <dd>设计 EU 区域活动落地页的桌面端、移动端及页面模块，完成视觉布局与促销信息编排。</dd>
+          </div>
+          <div>
+            <dt>AIGC 创作</dt>
+            <dd>围绕产品卖点和使用场景提炼视觉概念，通过提示词迭代探索场景、构图与氛围，结合产品合成和细节精修，制作海外营销视觉。</dd>
+          </div>
+          <div>
+            <dt>AI 设计流程优化</dt>
+            <dd>梳理品牌规范、版式规则及审核标准，探索开源方案在营销设计中的应用，串联素材生成、多版本适配与尺寸延展，形成可复用的工作流及配套 Skill。</dd>
+          </div>
+        </dl>
+        <button class="pill experience-case" type="button" data-project="insta360">查看影石实习作品 ↗</button>
+      </div>
+      <p><span>2024.09 — 2026.04</span><strong>DPFS 数字出版工作室</strong>AI 视觉设计组成员 · 为 10 多个项目提供封面、版式、展览与宣传物料设计支持。</p>
+      <p><span>获奖经历</span><strong>未来设计师 AI 视频创作二等奖</strong>中国好创意暨全国数字艺术大赛可视化设计三等奖</p>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+ <div class="contact-stage"><h2 id="contact-title">Stay curious. Keep creating.</h2><p class="contact-subtitle">让好奇继续，让下一个想法发生。</p>
+ <div class="contact-left"><p class="contact-poem">看见细微的结构<br>保存柔软的想象<br>让设计回应生活<br>让世界轻一点</p><div class="contact-item"><span>交流 / 合作</span><a href="mailto:2385526164@qq.com">2385526164@qq.com ↗</a></div><div class="contact-item"><span>微信 / WeChat</span><button id="copy-wechat">baipu1030 · 复制</button><p id="copy-status" role="status"></p></div></div>
+ <div class="contact-right"><p class="contact-poem">Visual identities<br>Interactive experiences<br>AI & moving images</p><div class="contact-item"><span>继续探索 / Selected works</span><a href="#projects">查看全部作品 ↗</a></div><div class="contact-item"><span>代码与实验 / GitHub</span><a href="https://github.com/iris-designlab/" target="_blank" rel="noopener noreferrer">iris-designlab ↗</a></div></div>
+ <p class="contact-center-note">世界有浮力。<br>放松，就会被托举。</p><p class="contact-background" aria-hidden="true">Ideas keep floating.</p>
+ <footer><span>赵苗青 / MANMAN<br>视觉 · 交互 · AI 创作</span><span>© 2026 赵苗青<br>保持好奇，继续探索。</span><a href="#home">回到起点 ↑</a></footer>
+ </div></section>
+</main>
+<div class="progress-ui"><span id="chapter-name">序幕</span><div class="progress-track"><span id="progress-fill"></span></div><span id="progress-value">0%</span></div>
+<div class="scroll-hint" id="scroll-hint"><span class="mouse-mark"></span><span>向下滚动，展开故事</span></div>
+<dialog id="project-dialog" aria-labelledby="case-title"><div class="dialog-bar"><span id="dialog-label"></span><button class="pill" id="close-dialog" aria-label="关闭项目详情">关闭 ×</button></div><div class="dialog-content" id="dialog-content"></div></dialog>
+<script src="light-study.js"></script><script src="app.js?v=case-copy"></script><script src="unwind-explore.js?v=portfolio-nov"></script><script src="textures.js"></script><script src="vendor/three.min.js"></script><script src="ice-factory.js"></script><script src="yarn-drop-physics.js"></script><script src="yarn-unwind.js?v=portfolio-nov"></script><script src="scene.js?v=portfolio-nov"></script><script src="about-thread.js?v=1"></script><script src="lab.js?v=work-index"></script><script src="spatial-fog.js"></script>
+<button id="sound-toggle" class="sound-toggle" aria-pressed="false" aria-label="开启交互音效"><span class="sound-label">音效关</span><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><script src="ice-audio.js"></script></body></html>
